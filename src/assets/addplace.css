@@ -1,0 +1,124 @@
+/* ===== Layout Wrapper ===== */
+.addplace-layout {
+  display: flex;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #d6f0ff, #fff5e6, #ffe6e6);
+  font-family: "Poppins", sans-serif;
+}
+
+/* ===== Sidebar (same as Home) ===== */
+.sidebar {
+  width: 220px;
+  background-color: #ffcccc;
+  display: flex;
+  flex-direction: column;
+  padding-top: 30px;
+  box-shadow: 2px 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.nav-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 15px 25px;
+  font-size: 18px;
+  color: #cc3333;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.nav-item:hover,
+.nav-item.active {
+  background-color: #ffe6e6;
+  border-left: 4px solid #cc3333;
+}
+
+/* ===== Existing Add Place Styles (UNCHANGED) ===== */
+
+.addplace-container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 50px;
+}
+
+.addplace-title {
+  font-size: 32px;
+  color: #cc3333;
+  font-weight: 600;
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+.addplace-form {
+  background: #ffffff;
+  width: 420px;
+  padding: 35px 45px;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(204, 51, 51, 0.25);
+  display: flex;
+  flex-direction: column;
+  animation: fadeIn 0.4s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.addplace-form label {
+  color: #cc3333;
+  font-size: 14px;
+  font-weight: 600;
+  margin-top: 14px;
+  margin-bottom: 5px;
+}
+
+.addplace-form input,
+.addplace-form textarea {
+  border: 2px solid #ffd6d6;
+  border-radius: 8px;
+  padding: 12px;
+  font-size: 14px;
+  background: #fff;
+  transition: all 0.3s;
+}
+
+.addplace-form input:focus,
+.addplace-form textarea:focus {
+  border-color: #cc3333;
+  box-shadow: 0 0 6px rgba(204, 51, 51, 0.4);
+}
+
+.addplace-form textarea {
+  resize: vertical;
+  min-height: 70px;
+}
+
+.addplace-btn {
+  margin-top: 25px;
+  background: #cc3333;
+  color: white;
+  padding: 12px 15px;
+  border: none;
+  border-radius: 10px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.3s ease;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+}
+
+.addplace-btn:hover {
+  background: #b02828;
+  transform: translateY(-2px);
+}
+
+.addplace-message {
+  margin-top: 18px;
+  color: #cc3333;
+  font-weight: 600;
+  text-align: center;
+  font-size: 15px;
+}

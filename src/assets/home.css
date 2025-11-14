@@ -1,0 +1,324 @@
+.home-container {
+  display: flex;
+  height: 100vh;
+  background: linear-gradient(135deg, #d6f0ff, #fff5e6, #ffe6e6);
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 220px;
+  background-color: #ffcccc;
+  display: flex;
+  flex-direction: column;
+  padding-top: 30px;
+  box-shadow: 2px 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.nav-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 15px 25px;
+  font-size: 18px;
+  color: #cc3333;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.nav-item:hover, .nav-item.active {
+  background-color: #ffe6e6;
+  border-left: 4px solid #cc3333;
+}
+
+/* Main content */
+.main-content {
+  flex: 1;
+  padding: 40px;
+}
+
+.title {
+  text-align: right;
+  font-size: 36px;
+  color: #cc3333;
+  margin-bottom: 30px;
+  font-weight: bold;
+}
+
+/* Search bar */
+.search-bar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 30px;
+}
+
+.search-bar input {
+  width: 50%;
+  padding: 12px 16px;
+  border: 2px solid #cc3333;
+  border-radius: 8px;
+  outline: none;
+  font-size: 16px;
+}
+
+.search-bar button {
+  background-color: #cc3333;
+  color: white;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  transition: all 0.3s;
+}
+
+.search-bar button:hover {
+  background-color: #b02a2a;
+}
+
+/* Add button */
+.add-btn {
+  background-color: #0099cc;
+}
+
+.add-btn:hover {
+  background-color: #0077aa;
+}
+
+/* Places Grid */
+.places-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.place-card {
+  background-color: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s;
+}
+
+.place-card:hover {
+  transform: translateY(-5px);
+}
+
+.place-card h3 {
+  color: #cc3333;
+  margin-bottom: 5px;
+}
+
+.city {
+  color: gray;
+  margin-bottom: 10px;
+}
+
+.rating {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin-bottom: 10px;
+  font-size: 16px;
+}
+
+.star {
+  color: gold;
+}
+
+.actions {
+  display: flex;
+  justify-content: space-between;
+}
+
+.like-btn {
+  background: none;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+  color: #ff3333;
+}
+
+.review-btn {
+  background-color: #ff9999;
+  border: none;
+  border-radius: 6px;
+  padding: 6px 10px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.review-btn:hover {
+  background-color: #ff6666;
+}
+
+/* --- Extra styling additions --- */
+
+.title {
+  text-align: center;
+  margin-top: 20px;
+  margin-bottom: 40px;
+}
+
+.search-section {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Suggestions dropdown */
+.suggestions {
+  position: absolute;
+  top: 60px;
+  width: 50%;
+  background: white;
+  border: 1px solid #cc3333;
+  border-radius: 6px;
+  list-style: none;
+  padding: 0;
+  margin: 5px 0 0 0;
+  z-index: 10;
+  max-height: 200px;
+  overflow-y: auto;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.suggestions li {
+  padding: 10px;
+  cursor: pointer;
+}
+
+.suggestions li:hover {
+  background-color: #ffe6e6;
+}
+
+/* ❤️ Heart hover & liked styles */
+.like-btn {
+  transition: transform 0.2s ease, color 0.3s ease, text-shadow 0.3s ease;
+}
+
+.like-btn:hover {
+  transform: scale(1.3);
+  color: #ff6666;
+  text-shadow: 0 0 8px rgba(255, 102, 102, 0.6);
+}
+
+.like-btn.liked {
+  color: #ff1a1a;
+  text-shadow: 0 0 10px rgba(255, 0, 0, 0.6);
+}
+
+/* ✅ Bottom toast message */
+.bottom-message {
+  position: fixed;
+  bottom: 25px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: linear-gradient(135deg, #ff9999, #cc3333);
+  color: white;
+  padding: 12px 25px;
+  border-radius: 25px;
+  font-weight: 500;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  animation: fadeSlide 0.4s ease, fadeOut 0.5s ease 2.5s forwards;
+  z-index: 9999;
+}
+
+.no-results {
+  color: #cc3333;
+  text-align: center;
+  font-weight: 500;
+  font-size: 1.1rem;
+  margin-top: 10px;
+  background-color: #ffe6e6;
+  border-radius: 8px;
+  padding: 10px;
+  width: fit-content;
+  margin-left: auto;
+  margin-right: auto;
+  box-shadow: 0 2px 4px rgba(204, 51, 51, 0.2);
+}
+
+/* ✅ Logout button */
+/* ✅ Logout button (Fixed, no overlap while scrolling) */
+/* Header bar for title + logout */
+.header-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+  padding-right: 20px;
+}
+
+/* ✅ Logout Button (Now scrolls normally) */
+.logout-btn {
+  background-color: #cc3333;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  font-size: 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s ease;
+  font-weight: 600;
+}
+
+.logout-btn:hover {
+  background-color: #a82828;
+}
+
+.header-bar {
+  position: relative;
+  display: flex;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+/* Force title center */
+.center-title {
+  flex: 1;
+  text-align: center;
+}
+
+/* Move logout button to right without disturbing center */
+.logout-btn {
+  position: absolute;
+  right: 20px;
+  top: 0;
+}
+
+
+
+/* ✅ Logout Message */
+.logout-success {
+  text-align: center;
+  color: #28a745;
+  font-weight: 600;
+  font-size: 18px;
+  margin-bottom: 15px;
+}
+
+
+@keyframes fadeSlide {
+  from {
+    opacity: 0;
+    transform: translate(-50%, 20px);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, 0);
+  }
+}
+
+@keyframes fadeOut {
+  to {
+    opacity: 0;
+    transform: translate(-50%, 20px);
+  }
+}

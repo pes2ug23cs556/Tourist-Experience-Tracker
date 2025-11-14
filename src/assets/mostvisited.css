@@ -1,0 +1,107 @@
+.mostvisited-container {
+  display: flex;
+  height: 100vh;
+  background: linear-gradient(135deg, #fff5f5, #ffe6e6, #fff0f0);
+  font-family: "Poppins", sans-serif;
+}
+
+/* Sidebar (same as home for consistency) */
+.sidebar {
+  width: 220px;
+  background-color: #ffcccc;
+  display: flex;
+  flex-direction: column;
+  padding-top: 30px;
+  box-shadow: 2px 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.nav-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 15px 25px;
+  font-size: 18px;
+  color: #cc3333;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.nav-item:hover,
+.nav-item.active {
+  background-color: #ffe6e6;
+  border-left: 4px solid #cc3333;
+}
+
+/* Main content */
+.main-content {
+  flex: 1;
+  padding: 40px;
+}
+
+.title {
+  text-align: center;
+  font-size: 36px;
+  color: #cc3333;
+  font-weight: bold;
+  margin-bottom: 40px;
+}
+
+/* Cards grid */
+.visited-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.visited-card {
+  background-color: white;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.visited-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 16px rgba(204, 51, 51, 0.2);
+}
+
+.visited-card h3 {
+  color: #cc3333;
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.city {
+  color: #555;
+  font-weight: 500;
+  margin-bottom: 5px;
+}
+
+.country {
+  color: gray;
+  font-size: 15px;
+  margin-bottom: 15px;
+}
+
+.visits {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+  color: #ff6666;
+  font-weight: 600;
+  font-size: 16px;
+}
+
+.star {
+  color: gold;
+  font-size: 18px;
+}
+
+.no-data {
+  text-align: center;
+  color: #999;
+  font-size: 18px;
+}

@@ -1,0 +1,169 @@
+/* Container structure similar to Home */
+.favourite-container {
+  display: flex;
+  height: 100vh;
+  background-color: #fff5f5;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 230px;
+  background-color: #ffe6e6;
+  color: #cc3333;
+  display: flex;
+  flex-direction: column;
+  padding-top: 40px;
+  box-shadow: 2px 0 8px rgba(0, 0, 0, 0.1);
+}
+
+.nav-item {
+  padding: 15px 25px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.nav-item:hover {
+  background-color: #ffcccc;
+  transform: translateX(5px);
+}
+
+.nav-item.active {
+  background-color: #cc3333;
+  color: white;
+  border-radius: 10px 0 0 10px;
+}
+
+/* Main Content */
+.main-content {
+  flex: 1;
+  padding: 40px;
+  overflow-y: auto;
+}
+
+.title {
+  font-size: 28px;
+  color: #cc3333;
+  font-weight: 600;
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+/* Grid of favourite places */
+.places-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 25px;
+  margin-top: 20px;
+}
+
+.place-card {
+  background-color: white;
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 4px 10px rgba(204, 51, 51, 0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  position: relative;
+}
+
+.place-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 16px rgba(204, 51, 51, 0.25);
+}
+
+.place-card h3 {
+  font-size: 20px;
+  color: #cc3333;
+  margin-bottom: 8px;
+}
+
+.city {
+  color: #666;
+  font-size: 15px;
+  margin-bottom: 10px;
+}
+
+.desc {
+  font-size: 14px;
+  color: #333;
+  margin-bottom: 15px;
+  line-height: 1.4;
+}
+
+.rating {
+  font-size: 14px;
+  font-weight: 500;
+  color: #cc3333;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.star {
+  color: gold;
+}
+
+/* Delete Button */
+.delete-btn {
+  background-color: #cc3333;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 12px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 10px;
+}
+
+.delete-btn:hover {
+  background-color: #ff4d4d;
+  transform: scale(1.05);
+}
+
+/* Success message bar */
+.success-message {
+  position: fixed;
+  bottom: 25px;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: #4caf50;
+  color: white;
+  padding: 12px 25px;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 500;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  animation: fadeInOut 2.5s ease forwards;
+}
+
+@keyframes fadeInOut {
+  0% {
+    opacity: 0;
+    transform: translateX(-50%) translateY(20px);
+  }
+  10%,
+  80% {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+  }
+  100% {
+    opacity: 0;
+    transform: translateX(-50%) translateY(20px);
+  }
+}
+
+/* Empty state */
+.no-fav {
+  text-align: center;
+  color: #cc3333;
+  font-size: 18px;
+  margin-top: 60px;
+  font-weight: 500;
+}
